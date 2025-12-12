@@ -1,0 +1,15 @@
+streamlit
+langchain
+langchain_core
+langchain_community
+langsmith
+dotenv
+langchain_huggingface
+chromadb
+faiss-cpu
+langchain_chroma
+pandas
+numpy 
+pypdf
+pymupdf
+langchain_groq
